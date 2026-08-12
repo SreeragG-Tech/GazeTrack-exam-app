@@ -1,0 +1,6 @@
+{
+  "name": "GazeTrack",
+  "description": "Practice for the online coding exam with confidence. GazeTrack features an interactive online exam practice suite with live browser-based eye-tracking, posture, and hand behavioral proctoring feedback.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
